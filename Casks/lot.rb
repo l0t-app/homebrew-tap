@@ -1,6 +1,6 @@
 cask "lot" do
-  version "0.82.0"
-  sha256 "10581cce07befd25b3e048c0318da176aea15fba20b639b77810e55ff8c40366"
+  version "0.86.0"
+  sha256 "2805d59cee899d2b24d9fe81da37eaea813a4120d1aaca4ae59b9c72c8d87e21"
 
   url "https://github.com/l0t-app/releases/releases/download/lot-v#{version}/lot-darwin-arm64.zip"
   name "l0t"
