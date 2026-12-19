@@ -1,6 +1,6 @@
 cask "lot-server" do
-  version "0.20.7"
-  sha256 "81f8aa870ca602caa31618daa6384bf035de2b25d6577f5d0b66e704da548ae6"
+  version "0.20.8"
+  sha256 "face3264dab755c35f79858e61a42ef53dc7f28ddee88233db165af741a66374"
 
   url "https://github.com/l0t-app/releases/releases/download/server-v#{version}/lot-server-darwin-arm64.zip"
   name "l0t server"
